@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-slug="murilo-alves-fisioterapia">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dr. Murilo Alves | Fisioterapia Especializada em Dor — Belém, PA (Prévia não oficial)</title>
+  <meta name="description" content="Prévia não oficial — Dr. Murilo Alves, fisioterapeuta especialista em dor crônica, osteopatia e traumato-ortopedia em Belém/PA. Atendimento particular no Ed. Blessed Premium, Marco.">
+  <meta property="og:title" content="Dr. Murilo Alves | Fisioterapia Especializada em Dor — Belém, PA">
+  <meta property="og:description" content="Tratamentos especializados para dor crônica, coluna, hérnia de disco e nervo ciático sem cirurgia e sem excesso de medicação. Ed. Blessed Premium, Marco — Belém/PA.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img_7195_transformed_1.webp">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=zodiak@300,400,401,500&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F7F5F0;
+      --surface: #EFECE5;
+      --surface-card: #FCFBF8;
+      --ink: #0E1517;
+      --ink-muted: #4A5458;
+      --ink-soft: #6C767A;
+      --primary: #0F8A93;
+      --primary-deep: #0B6B73;
+      --primary-tint: rgba(15, 138, 147, 0.08);
+      --accent: #B89146;
+      --line: #DDD8CE;
+      --line-strong: #C9C2B5;
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --radius-pill: 9999px;
+      --font-display: 'Zodiak', 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --container: 1320px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { background: var(--bg); color: var(--ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    body { background: var(--bg); color: var(--ink); line-height: 1.6; overflow-x: hidden; }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+
+    .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 clamp(1.25rem, 4vw, 3.5rem); }
+
+    /* Header */
+    .site-header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      padding: 1rem 0;
+      background: rgba(247, 245, 240, 0.84);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(221, 216, 206, 0.7);
+      transition: padding 0.35s ease, background 0.35s ease;
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+    .brand-link { display: inline-flex; align-items: center; gap: 0.75rem; }
+    .brand-logo { height: 42px; width: auto; object-fit: contain; }
+    .nav-links { display: flex; align-items: center; gap: 2rem; font-size: 0.92rem; font-weight: 500; color: var(--ink-muted); }
+    .nav-links a { position: relative; padding: 0.25rem 0; transition: color 0.25s ease; }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-links a::after { content: ""; position: absolute; left: 0; bottom: 0; width: 0; height: 1px; background: var(--primary); transition: width 0.3s ease; }
+    .nav-links a:hover::after { width: 100%; }
+
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.65rem;
+      padding: 0.9rem 1.65rem; border-radius: var(--radius-pill);
+      background: var(--ink); color: #FCFBF8;
+      font-size: 0.94rem; font-weight: 500; letter-spacing: -0.01em;
+      transition: transform 0.28s cubic-bezier(.2,.8,.2,1), background 0.25s ease;
+      white-space: nowrap;
+    }
+    .btn-primary:hover { background: var(--primary-deep); transform: translateY(-1px); }
+    .btn-primary--teal { background: var(--primary); color: #FCFBF8; }
+    .btn-primary--teal:hover { background: var(--primary-deep); }
+    .btn-secondary {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      padding: 0.9rem 1.5rem; border-radius: var(--radius-pill);
+      border: 1px solid var(--line-strong); color: var(--ink);
+      font-size: 0.94rem; font-weight: 500; background: transparent;
+      transition: border-color 0.25s ease, background 0.25s ease;
+    }
+    .btn-secondary:hover { border-color: var(--ink); background: rgba(14, 21, 23, 0.04); }
+
+    /* Vertebral scroll progress indicator (signature detail, desktop only) */
+    .spine-rail {
+      position: fixed; right: 1.4rem; top: 50%; transform: translateY(-50%);
+      z-index: 60; display: flex; flex-direction: column; align-items: center; gap: 7px;
+      pointer-events: none;
+    }
+    .vertebra {
+      width: 10px; height: 4px; border-radius: 99px;
+      background: var(--line-strong); opacity: 0.65;
+      transition: background 0.35s ease, width 0.35s ease, opacity 0.35s ease;
+    }
+    .vertebra.active { background: var(--primary); width: 16px; opacity: 1; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: clamp(7.5rem, 12vw, 10.5rem) 0 clamp(3.5rem, 6vw, 5.5rem);
+      overflow: hidden;
+    }
+    .hero-canvas {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; z-index: 0; opacity: 0.75;
+    }
+    .hero-grid {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+      gap: clamp(2rem, 5vw, 4.5rem); align-items: end;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      font-family: var(--font-mono); font-size: 0.76rem; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--primary-deep);
+      margin-bottom: 1.5rem;
+    }
+    .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--primary); }
+    .hero-title {
+      font-family: var(--font-display); font-weight: 300;
+      font-size: clamp(2.85rem, 6.2vw, 5.75rem);
+      line-height: 1.02; letter-spacing: -0.028em; color: var(--ink);
+      max-width: 14ch;
+    }
+    .hero-title em { font-style: italic; color: var(--primary-deep); font-weight: 400; }
+    .hero-side { display: flex; flex-direction: column; gap: 1.5rem; padding-bottom: 0.5rem; }
+    .hero-lead { font-size: clamp(1.05rem, 1.3vw, 1.18rem); color: var(--ink-muted); line-height: 1.65; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; align-items: center; }
+    .hero-meta-strip {
+      position: relative; z-index: 2;
+      margin-top: clamp(2.75rem, 5vw, 4.25rem);
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--line);
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem;
+    }
+    .meta-item-label { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-soft); margin-bottom: 0.3rem; }
+    .meta-item-val { font-size: 0.96rem; font-weight: 500; color: var(--ink); }
+
+    /* Scroll-expanding clinical showcase (21st.dev / Awwwards inspired) */
+    .showcase-section { padding: 1.5rem 0 clamp(4.5rem, 8vw, 7.5rem); }
+    .showcase-stage {
+      width: 100%; display: flex; justify-content: center;
+      padding: 0 clamp(1rem, 3vw, 2.5rem);
+    }
+    .showcase-frame {
+      position: relative; width: 78%; max-width: 1440px;
+      aspect-ratio: 16 / 9.5; border-radius: 28px; overflow: hidden;
+      background: #142226; border: 1px solid var(--line);
+      will-change: width, border-radius;
+    }
+    .showcase-frame img {
+      width: 100%; height: calc(100% + 44px); margin-top: -32px; object-fit: cover; object-position: center 24%;
+      transform: scale(1.05); will-change: transform;
+    }
+    .showcase-scrim {
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(14,21,23,0.0) 40%, rgba(14,21,23,0.84) 100%);
+      pointer-events: none;
+    }
+    .showcase-caption {
+      position: absolute; left: clamp(1.25rem, 3.5vw, 3rem); right: clamp(1.25rem, 3.5vw, 3rem); bottom: clamp(1.25rem, 3vw, 2.5rem);
+      display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem;
+      color: #FCFBF8;
+    }
+    .showcase-caption-title { font-family: var(--font-display); font-size: clamp(1.45rem, 2.6vw, 2.35rem); font-weight: 400; line-height: 1.15; max-width: 24ch; }
+    .showcase-badge {
+      flex-shrink: 0; padding: 0.6rem 1.05rem; border-radius: var(--radius-pill);
+      background: rgba(252, 251, 248, 0.14); backdrop-filter: blur(10px);
+      border: 1px solid rgba(252, 251, 248, 0.25);
+      font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.04em; color: #FCFBF8;
+    }
+
+    /* Section base */
+    .section { padding: clamp(4.5rem, 8.5vw, 8rem) 0; border-top: 1px solid var(--line); }
+    .section-head {
+      display: grid; grid-template-columns: minmax(0, 0.4fr) minmax(0, 0.6fr);
+      gap: 2rem; align-items: end; margin-bottom: clamp(2.5rem, 5vw, 4rem);
+    }
+    .section-index { font-family: var(--font-mono); font-size: 0.78rem; color: var(--primary-deep); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.75rem; }
+    .section-title {
+      font-family: var(--font-display); font-weight: 300;
+      font-size: clamp(2.15rem, 4.2vw, 3.6rem);
+      line-height: 1.08; letter-spacing: -0.025em; color: var(--ink);
+    }
+    .section-sub { font-size: 1.06rem; color: var(--ink-muted); max-width: 52ch; line-height: 1.65; }
+
+    /* Asymmetric Bento: Conditions & Techniques */
+    .bento-grid {
+      display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1.25rem;
+    }
+    .bento-card {
+      background: var(--surface-card); border: 1px solid var(--line);
+      border-radius: var(--radius-lg); padding: clamp(1.5rem, 3vw, 2.35rem);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem;
+      transition: border-color 0.3s ease, transform 0.35s cubic-bezier(.2,.8,.2,1);
+    }
+    .bento-card:hover { border-color: var(--primary); }
+    .bento-card--tall { grid-column: span 5; background: var(--surface); }
+    .bento-card--wide { grid-column: span 7; }
+    .bento-card--full-left { grid-column: span 7; background: #0E1517; color: #F7F5F0; border-color: #0E1517; }
+    .bento-card--full-left .card-kicker { color: #6CD0D7; }
+    .bento-card--full-left p { color: rgba(247, 245, 240, 0.78); }
+    .bento-card--right { grid-column: span 5; background: var(--surface-card); }
+    .card-kicker { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--primary-deep); }
+    .card-title { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.55rem, 2.3vw, 2.1rem); line-height: 1.15; letter-spacing: -0.02em; }
+
+    .condition-list {
+      list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem 1.25rem;
+    }
+    .condition-list li {
+      display: flex; align-items: baseline; gap: 0.6rem;
+      padding: 0.55rem 0; border-bottom: 1px solid var(--line);
+      font-size: 0.96rem; color: var(--ink);
+    }
+    .condition-list li::before {
+      content: ""; width: 6px; height: 6px; border-radius: 50%;
+      background: var(--primary); flex-shrink: 0; transform: translateY(-1px);
+    }
+
+    .pill-cloud { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+    .method-pill {
+      padding: 0.5rem 0.95rem; border-radius: var(--radius-pill);
+      border: 1px solid var(--line-strong); background: var(--bg);
+      font-size: 0.88rem; font-weight: 500; color: var(--ink);
+      transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+    .method-pill:hover { background: var(--primary); border-color: var(--primary); color: #FCFBF8; }
+
+    /* Outcomes / Relief Journey */
+    .outcomes-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem;
+    }
+    .outcome-card {
+      padding: 1.85rem; border-radius: var(--radius-md);
+      background: var(--surface-card); border: 1px solid var(--line);
+      display: flex; flex-direction: column; gap: 0.9rem;
+    }
+    .outcome-num { font-family: var(--font-mono); font-size: 0.76rem; color: var(--accent); letter-spacing: 0.05em; }
+    .outcome-card h3 { font-family: var(--font-display); font-size: 1.45rem; font-weight: 400; line-height: 1.2; }
+    .outcome-card p { font-size: 0.94rem; color: var(--ink-muted); }
+
+    /* Specialist Bio + Private Consultation Manifesto */
+    .bio-grid {
+      display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(2rem, 5vw, 5rem); align-items: center;
+    }
+    .bio-photo-wrap {
+      position: relative; border-radius: var(--radius-lg); overflow: hidden;
+      background: var(--surface); border: 1px solid var(--line);
+      aspect-ratio: 4 / 4.2;
+    }
+    .bio-photo-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+    .bio-float-card {
+      position: absolute; left: 1.25rem; right: 1.25rem; bottom: 1.25rem;
+      padding: 1.15rem 1.35rem; border-radius: 16px;
+      background: rgba(252, 251, 248, 0.94); backdrop-filter: blur(10px);
+      border: 1px solid var(--line);
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    }
+    .bio-float-card strong { display: block; font-size: 0.95rem; color: var(--ink); }
+    .bio-float-card span { font-size: 0.82rem; color: var(--ink-muted); }
+    .bio-credentials {
+      list-style: none; margin: 1.75rem 0 2rem; border-top: 1px solid var(--line);
+    }
+    .bio-credentials li {
+      display: flex; justify-content: space-between; gap: 1rem;
+      padding: 0.9rem 0; border-bottom: 1px solid var(--line);
+      font-size: 0.96rem;
+    }
+    .bio-credentials li span:first-child { font-family: var(--font-mono); font-size: 0.74rem; color: var(--primary-deep); text-transform: uppercase; letter-spacing: 0.04em; padding-top: 0.15rem; }
+    .bio-credentials li span:last-child { text-align: right; color: var(--ink); font-weight: 500; }
+
+    .private-box {
+      margin-top: 2rem; padding: 1.65rem 1.85rem; border-radius: var(--radius-md);
+      background: var(--surface); border-left: 3px solid var(--primary);
+    }
+    .private-box h3 { font-family: var(--font-display); font-size: 1.45rem; font-weight: 400; margin-bottom: 0.55rem; }
+    .private-box p { font-size: 0.96rem; color: var(--ink-muted); }
+
+    /* Verified Google Reviews */
+    .reviews-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem;
+    }
+    .review-card {
+      background: var(--surface-card); border: 1px solid var(--line);
+      border-radius: var(--radius-lg); padding: 1.85rem;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem;
+    }
+    .review-quote { font-size: 0.98rem; color: var(--ink); line-height: 1.68; }
+    .review-author {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 1rem; border-top: 1px solid var(--line);
+      font-size: 0.88rem;
+    }
+    .review-author strong { font-weight: 600; color: var(--ink); }
+    .review-author span { font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-soft); }
+
+    /* FAQ 2-column sticky */
+    .faq-layout {
+      display: grid; grid-template-columns: minmax(0, 0.42fr) minmax(0, 0.58fr); gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: start;
+    }
+    .faq-sticky { position: sticky; top: 6.5rem; }
+    .faq-list { border-top: 1px solid var(--line); }
+    .faq-item { border-bottom: 1px solid var(--line); }
+    .faq-trigger {
+      width: 100%; text-align: left; padding: 1.35rem 0;
+      display: flex; align-items: center; justify-content: space-between; gap: 1.25rem;
+      font-size: 1.06rem; font-weight: 500; color: var(--ink);
+    }
+    .faq-icon {
+      width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--line-strong);
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+      transition: transform 0.3s ease, background 0.25s ease, border-color 0.25s ease;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); background: var(--primary); border-color: var(--primary); color: #FCFBF8; }
+    .faq-panel {
+      max-height: 0; overflow: hidden; transition: max-height 0.4s cubic-bezier(.2,.8,.2,1);
+    }
+    .faq-panel-inner { padding: 0 0 1.35rem; font-size: 0.96rem; color: var(--ink-muted); max-width: 60ch; line-height: 1.65; }
+
+    /* Location & Final CTA */
+    .cta-panel {
+      background: #0E1517; color: #F7F5F0; border-radius: 32px;
+      padding: clamp(2.5rem, 6vw, 5rem);
+      display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: clamp(2rem, 5vw, 4rem); align-items: center;
+      position: relative; overflow: hidden;
+    }
+    .cta-panel::after {
+      content: ""; position: absolute; right: -120px; top: -120px; width: 420px; height: 420px;
+      border-radius: 50%; background: radial-gradient(circle, rgba(15,138,147,0.22) 0%, rgba(15,138,147,0) 70%);
+      pointer-events: none;
+    }
+    .cta-panel .section-title { color: #FCFBF8; }
+    .cta-panel p { color: rgba(247, 245, 240, 0.78); font-size: 1.04rem; margin: 1.15rem 0 2rem; max-width: 46ch; }
+    .location-card {
+      position: relative; z-index: 2;
+      background: rgba(252, 251, 248, 0.06); border: 1px solid rgba(252, 251, 248, 0.14);
+      border-radius: 20px; padding: 1.85rem; display: flex; flex-direction: column; gap: 1.15rem;
+    }
+    .loc-row-label { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: #6CD0D7; margin-bottom: 0.25rem; }
+    .loc-row-val { font-size: 0.98rem; color: #FCFBF8; }
+    .loc-link { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.9rem; color: #8DE0E6; margin-top: 0.25rem; text-decoration: underline; text-underline-offset: 4px; }
+
+    /* Footer */
+    .site-footer { padding: 2.75rem 0 3.25rem; border-top: 1px solid var(--line); margin-top: 4rem; }
+    .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
+    .footer-note { font-size: 0.84rem; color: var(--ink-soft); }
+    .footer-preview-tag {
+      margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line);
+      font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-soft);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem;
+    }
+
+    /* Mobile */
+    @media (max-width: 980px) {
+      .spine-rail { display: none; }
+      .nav-links { display: none; }
+      .hero-grid, .section-head, .bio-grid, .faq-layout, .cta-panel { grid-template-columns: 1fr; }
+      .hero-meta-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .showcase-frame { width: 100% !important; border-radius: 20px !important; aspect-ratio: 4 / 3; }
+      .bento-card--tall, .bento-card--wide, .bento-card--full-left, .bento-card--right { grid-column: span 12; }
+      .outcomes-grid, .reviews-grid { grid-template-columns: 1fr; }
+      .faq-sticky { position: static; }
+      .showcase-caption { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 560px) {
+      .condition-list { grid-template-columns: 1fr; }
+      .brand-logo { height: 34px; }
+      .site-header .btn-primary { padding: 0.65rem 1.1rem; font-size: 0.84rem; }
+      .hero-title { font-size: 2.55rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Signature subtle vertebral scroll axis -->
+  <aside class="spine-rail" aria-hidden="true">
+    <span class="vertebra active"></span>
+    <span class="vertebra"></span>
+    <span class="vertebra"></span>
+    <span class="vertebra"></span>
+    <span class="vertebra"></span>
+    <span class="vertebra"></span>
+    <span class="vertebra"></span>
+  </aside>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-link" aria-label="Dr. Murilo Alves — Fisioterapia Especializada">
+        <img src="assets/logo.webp" alt="Logo Dr. Murilo Alves Fisioterapia Especializada" class="brand-logo" width="180" height="97">
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#tratamentos">Tratamentos</a>
+        <a href="#especialista">Dr. Murilo</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#localizacao">Consultório</a>
+      </nav>
+      <a href="https://wa.me/5591981785467?text=Ol%C3%A1%2C%20Dr.%20Murilo!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20tratamento%20de%20dor%20em%20Bel%C3%A9m." target="_blank" rel="noopener" class="btn-primary">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        Agendar avaliação
+      </a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <canvas id="breath-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow hero-stagger">
+              <span class="eyebrow-dot"></span>
+              Belém · PA — Fisioterapia Especializada em Dor
+            </div>
+            <h1 class="hero-title hero-stagger">
+              Volte a se mover <em>sem dor</em> e sem depender de remédios.
+            </h1>
+          </div>
+          <div class="hero-side hero-stagger">
+            <p class="hero-lead">
+              Diagnóstico preciso e tratamento especializado para dores crônicas, coluna, hérnia de disco e nervo ciático — com o tempo que o seu caso precisa, sem cirurgia e sem pressa.
+            </p>
+            <div class="hero-actions">
+              <a href="https://wa.me/5591981785467?text=Ol%C3%A1%2C%20Dr.%20Murilo!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20tratamento%20de%20dor%20em%20Bel%C3%A9m." target="_blank" rel="noopener" class="btn-primary btn-primary--teal">
+                Agendar consulta pelo WhatsApp
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="#tratamentos" class="btn-secondary">Ver tratamentos</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-meta-strip hero-stagger">
+          <div>
+            <div class="meta-item-label">Experiência clínica</div>
+            <div class="meta-item-val">13 anos tratando dores crônicas</div>
+          </div>
+          <div>
+            <div class="meta-item-label">Sociedades</div>
+            <div class="meta-item-val">Membro SBED e ABRAFITO</div>
+          </div>
+          <div>
+            <div class="meta-item-label">Modalidade</div>
+            <div class="meta-item-val">Atendimento particular individual</div>
+          </div>
+          <div>
+            <div class="meta-item-label">Localização</div>
+            <div class="meta-item-val">Ed. Blessed Premium, Marco — Belém</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll-expanding clinical media showcase -->
+    <section class="showcase-section" aria-label="Consultório do Dr. Murilo Alves">
+      <div class="showcase-stage">
+        <div class="showcase-frame" id="expand-frame">
+          <img src="assets/img_7195_transformed_1.webp" alt="Dr. Murilo Alves em seu consultório com modelo anatômico de coluna" id="expand-img">
+          <div class="showcase-scrim"></div>
+          <div class="showcase-caption">
+            <div class="showcase-caption-title">
+              Na primeira consulta você já é avaliado com calma e recebe atendimento para começar a aliviar a dor.
+            </div>
+            <div class="showcase-badge">ESPECIALISTA EM DOR · OSTEOPATIA · ORTOPEDIA</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Asymmetric Bento: Conditions & Techniques -->
+    <section class="section" id="tratamentos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-index">01 / Especialidades</div>
+            <h2 class="section-title">Tratamento desenhado para a causa real da sua dor.</h2>
+          </div>
+          <p class="section-sub">
+            Em vez de protocolos genéricos ou sessões rápidas de convênio, cada atendimento combina avaliação clínica detalhada com recursos avançados de fisioterapia ortopédica, osteopatia e controle da dor.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-card--tall reveal">
+            <div>
+              <div class="card-kicker">Condições tratadas</div>
+              <h3 class="card-title" style="margin-top:0.65rem;">Dores agudas, crônicas e recidivantes</h3>
+            </div>
+            <ul class="condition-list">
+              <li>Dores na coluna</li>
+              <li>Hérnias de disco</li>
+              <li>Dor ciática (nervo ciático)</li>
+              <li>Dores crônicas</li>
+              <li>Dores de cabeça e enxaquecas</li>
+              <li>Dores orofaciais</li>
+              <li>Artroses</li>
+              <li>Dores nos joelhos</li>
+              <li>Dor no ombro</li>
+              <li>Fibromialgia</li>
+            </ul>
+          </article>
+
+          <article class="bento-card bento-card--wide reveal">
+            <div>
+              <div class="card-kicker">Recursos terapêuticos</div>
+              <h3 class="card-title" style="margin-top:0.65rem;">Métodos integrados conforme o seu diagnóstico</h3>
+              <p style="margin-top:0.75rem; color:var(--ink-muted); max-width:56ch;">
+                Cada técnica é escolhida após identificar o que mantém a dor ativa no seu corpo — do alinhamento mecânico à neuromodulação periférica.
+              </p>
+            </div>
+            <div class="pill-cloud">
+              <span class="method-pill">Especialista em Dor</span>
+              <span class="method-pill">Osteopatia</span>
+              <span class="method-pill">Quiropraxia</span>
+              <span class="method-pill">Fisioterapia Ortopédica</span>
+              <span class="method-pill">Acupuntura</span>
+              <span class="method-pill">Laserterapia</span>
+              <span class="method-pill">Neuromodulação Periférica da Dor</span>
+              <span class="method-pill">Musculação Terapêutica</span>
+              <span class="method-pill">RPG</span>
+              <span class="method-pill">Agulhamento a Seco (Dry Needling)</span>
+              <span class="method-pill">Método McKenzie</span>
+              <span class="method-pill">Método Busquet</span>
+              <span class="method-pill">Liberação Miofascial</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card--full-left reveal">
+            <div>
+              <div class="card-kicker">Por que o atendimento é particular</div>
+              <h3 class="card-title" style="margin-top:0.65rem; color:#FCFBF8;">A consulta de convênio é rápida e raramente resolve a raiz do problema.</h3>
+              <p style="margin-top:0.9rem; max-width:56ch;">
+                Os planos de saúde não cobrem especialidades avançadas de dor e osteopatia nem permitem o tempo clínico necessário. Por isso, o Dr. Murilo atende exclusivamente de forma particular — para avaliar sem pressa, explicar com clareza o que está acontecendo e iniciar o tratamento já na primeira consulta.
+              </p>
+            </div>
+            <div>
+              <a href="https://wa.me/5591981785467?text=Ol%C3%A1%2C%20Dr.%20Murilo!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20tratamento%20de%20dor%20em%20Bel%C3%A9m." target="_blank" rel="noopener" class="btn-primary btn-primary--teal">
+                Solicitar informações da consulta
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card--right reveal">
+            <div>
+              <div class="card-kicker">Sem cirurgia</div>
+              <h3 class="card-title" style="margin-top:0.65rem;">A grande maioria das dores não é caso cirúrgico.</h3>
+              <p style="margin-top:0.85rem; color:var(--ink-muted);">
+                Uma porcentagem muito pequena das dores precisa de cirurgia. O foco do tratamento é devolver estabilidade, reduzir crises e evitar procedimentos invasivos com acompanhamento baseado em evidência.
+              </p>
+            </div>
+            <div style="font-family:var(--font-mono); font-size:0.78rem; color:var(--primary-deep); border-top:1px solid var(--line); padding-top:1rem;">
+              ABORDAGEM NÃO INVASIVA · FOCO EM QUALIDADE DE VIDA
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- What the patient can expect -->
+    <section class="section" style="background: var(--surface);">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-index">02 / O que esperar</div>
+            <h2 class="section-title">Recuperação que volta para a sua rotina.</h2>
+          </div>
+          <p class="section-sub">
+            O objetivo do tratamento vai além de aliviar a crise momentânea: é devolver autonomia para dormir, caminhar, treinar e viver sem o peso constante da dor.
+          </p>
+        </div>
+
+        <div class="outcomes-grid">
+          <div class="outcome-card reveal">
+            <span class="outcome-num">01 — MOVIMENTO</span>
+            <h3>Voltar a caminhar, dobrar o tronco e se exercitar sem dor</h3>
+            <p>Melhora progressiva na capacidade de realizar atividades diárias e retomar a atividade física com segurança.</p>
+          </div>
+          <div class="outcome-card reveal">
+            <span class="outcome-num">02 — DESCANSO</span>
+            <h3>Dormir sem dor e reduzir o estresse das crises</h3>
+            <p>Controle da dor local e irradiada para quebrar o ciclo de noites mal dormidas, irritabilidade e cansaço.</p>
+          </div>
+          <div class="outcome-card reveal">
+            <span class="outcome-num">03 — AUTONOMIA</span>
+            <h3>Menos crises e menor dependência de medicamentos</h3>
+            <p>Redução da frequência e da intensidade das crises, diminuindo a necessidade de remédios no dia a dia.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Dr. Murilo Alves -->
+    <section class="section" id="especialista">
+      <div class="container">
+        <div class="bio-grid">
+          <div class="bio-photo-wrap reveal">
+            <img src="assets/imagem.webp" alt="Dr. Murilo Alves — Fisioterapeuta Especialista em Dor em Belém">
+            <div class="bio-float-card">
+              <div>
+                <strong>Dr. Murilo Alves</strong>
+                <span>Fisioterapia Especializada em Dor</span>
+              </div>
+              <span style="font-family:var(--font-mono); font-size:0.74rem; color:var(--primary-deep); font-weight:500;">13 ANOS</span>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <div class="section-index">03 / Quem será seu fisioterapeuta</div>
+            <h2 class="section-title">Ciência, escuta e 13 anos dedicados ao controle da dor.</h2>
+            <p style="margin-top:1.25rem; color:var(--ink-muted); font-size:1.05rem;">
+              Há 13 anos o Dr. Murilo Alves ajuda pessoas com dores crônicas a recuperarem qualidade de vida sem cirurgias e sem se intoxicarem de medicamentos — explicando de forma clara as causas da dor e conduzindo cada etapa do tratamento de perto.
+            </p>
+
+            <ul class="bio-credentials">
+              <li><span>Especialização</span><span>Especialista em Dor</span></li>
+              <li><span>Especialização</span><span>Traumato-Ortopedia e Osteopatia</span></li>
+              <li><span>Sociedade Científica</span><span>Membro da SBED (Soc. Bras. para o Estudo da Dor)</span></li>
+              <li><span>Associação</span><span>Membro da ABRAFITO</span></li>
+            </ul>
+
+            <div class="private-box">
+              <h3>Acompanhamento humano do primeiro dia ao retorno à rotina</h3>
+              <p>Além da avaliação e do atendimento presencial no consultório, você entende as causas da sua dor e recebe orientações práticas para manter os resultados em casa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Google Reviews -->
+    <section class="section" id="depoimentos" style="background: var(--surface);">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-index">04 / Relatos reais</div>
+            <h2 class="section-title">O que dizem pacientes atendidos em Belém.</h2>
+          </div>
+          <p class="section-sub">
+            Avaliações reais publicadas no Google por pacientes que chegaram em crise ou convivendo com dor há meses.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <p class="review-quote">
+              “Eu estava com 15 dias de pós-operatório de uma hérnia na lombar quando encontrei o serviço do Murilo aqui no Google. Foi a melhor decisão que pude tomar. Fiz 7 sessões de acompanhamento e na segunda sessão já comecei a me sentir bem melhor.”
+            </p>
+            <div class="review-author">
+              <strong>Aline Martins</strong>
+              <span>AVALIAÇÃO GOOGLE</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <p class="review-quote">
+              “O Dr. Murilo é especialista em dor crônica, possui domínio no assunto e colaborou muito para minha qualidade de vida. Explica por meio de vídeos e slides as causas e exercícios, e faz com que o paciente desempenhe os exercícios em casa. Muito prestativo.”
+            </p>
+            <div class="review-author">
+              <strong>Paulo Barroso</strong>
+              <span>AVALIAÇÃO GOOGLE</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <p class="review-quote">
+              “O Murilo veio no auge da minha dor, uma dor insuportável, constante e contínua. Na primeira sessão com crise de dor senti uma melhora drástica. Hoje posso dizer o quão estou melhor e com zero níveis de dor. Profissional exemplar.”
+            </p>
+            <div class="review-author">
+              <strong>Saulo Maués</strong>
+              <span>AVALIAÇÃO GOOGLE</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <p class="review-quote">
+              “Cheguei já num processo de dor havia mais de 3 meses sem melhora. Comecei os atendimentos com o Murilo e paulatinamente as dores foram diminuindo e hoje estou sem dor e já retornei às atividades físicas, inclusive.”
+            </p>
+            <div class="review-author">
+              <strong>Franci Cardoso</strong>
+              <span>AVALIAÇÃO GOOGLE</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <p class="review-quote">
+              “Minha mãe estava com uma dor nas pernas que nenhum medicamento passava, estava quase travando, e já após duas sessões em tratamento com Dr. Murilo teve melhoras. Como disse minha mãe: Dr. Murilo foi um anjo na vida dela.”
+            </p>
+            <div class="review-author">
+              <strong>Geanne Simão</strong>
+              <span>AVALIAÇÃO GOOGLE</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <p class="review-quote">
+              “Cheguei lá há dias sem dormir por conta da dor e saí recuperada, voltei a dormir bem e a conseguir fazer os exercícios sem dor. Profissional brilhante.”
+            </p>
+            <div class="review-author">
+              <strong>Holmes Kerollen</strong>
+              <span>AVALIAÇÃO GOOGLE</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="duvidas">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-sticky reveal">
+            <div class="section-index">05 / Dúvidas frequentes</div>
+            <h2 class="section-title">Respostas diretas antes de agendar.</h2>
+            <p style="margin-top:1rem; color:var(--ink-muted); max-width:38ch;">
+              Se preferir explicar seu caso diretamente, envie uma mensagem no WhatsApp do consultório em Belém.
+            </p>
+            <div style="margin-top:1.75rem;">
+              <a href="https://wa.me/5591981785467?text=Ol%C3%A1%2C%20Dr.%20Murilo!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20tratamento%20de%20dor%20em%20Bel%C3%A9m." target="_blank" rel="noopener" class="btn-primary">
+                Falar pelo WhatsApp (91) 98178-5467
+              </a>
+            </div>
+          </div>
+
+          <div class="faq-list reveal">
+            <div class="faq-item open">
+              <button class="faq-trigger" aria-expanded="true">
+                <span>Quanto tempo leva para ver resultados?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel" style="max-height: 220px;">
+                <div class="faq-panel-inner">
+                  Muitos pacientes experimentam alívio já nos primeiros dias, com melhorias contínuas ao longo do tratamento. Outros casos começam a evoluir no primeiro ou segundo mês, pois a resposta é individual conforme o tempo e a origem da dor.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false">
+                <span>Na primeira consulta eu já recebo algum tratamento?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  Sim. Na própria consulta o Dr. Murilo realiza uma avaliação completa para entender a origem das suas dores e já inicia o atendimento para começar a aliviar o quadro.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false">
+                <span>O tratamento é seguro e sem dor?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  Sim. O foco é o controle da dor sem cirurgias e sem excesso de medicações. Pacientes em crise costumam apresentar grande rigidez, então pode haver desconforto momentâneo ao reduzir essa rigidez — sem sinal de gravidade e sem deixar você pior em 24 horas.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false">
+                <span>Sinto dor há muito tempo, vou precisar operar?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  Uma porcentagem muito pequena das dores são casos cirúrgicos. A avaliação com um especialista em dor identifica exatamente quais fatores estão mantendo o sintoma para tratá-los de forma conservadora.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false">
+                <span>Por que o atendimento não é por plano de saúde?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  Os planos de saúde não cobrem especialidades avançadas de tratamento de dor e osteopatia nem o tempo necessário de consulta. O atendimento particular garante dedicação total para resolver o seu problema.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-trigger" aria-expanded="false">
+                <span>Onde fica o consultório em Belém e como recebo informações?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-panel">
+                <div class="faq-panel-inner">
+                  O consultório fica no Edifício Blessed Premium — Tv. Dr. Enéas Pinheiro, 2818, Bairro Marco, Belém/PA. Você pode agendar e receber todas as informações sobre a consulta diretamente pelo WhatsApp (91) 98178-5467.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Final CTA -->
+    <section class="section" id="localizacao" style="border-top:none; padding-top: 1rem;">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div>
+            <div class="card-kicker" style="color:#6CD0D7; margin-bottom:0.85rem;">Agendamento em Belém · PA</div>
+            <h2 class="section-title">Pronto para dar o primeiro passo contra a dor?</h2>
+            <p>
+              Fale diretamente pelo WhatsApp para tirar suas dúvidas sobre a avaliação e escolher o melhor horário no consultório.
+            </p>
+            <a href="https://wa.me/5591981785467?text=Ol%C3%A1%2C%20Dr.%20Murilo!%20Gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20tratamento%20de%20dor%20em%20Bel%C3%A9m." target="_blank" rel="noopener" class="btn-primary btn-primary--teal">
+              Agendar pelo WhatsApp (91) 98178-5467
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+
+          <div class="location-card">
+            <div>
+              <div class="loc-row-label">Consultório</div>
+              <div class="loc-row-val">Edifício Blessed Premium<br>Tv. Dr. Enéas Pinheiro, 2818 — Marco, Belém/PA</div>
+              <a class="loc-link" href="https://www.google.com/maps/search/?api=1&query=Tv.+Dr.+En%C3%A9as+Pinheiro+2818+Marco+Bel%C3%A9m+PA" target="_blank" rel="noopener">
+                Abrir rota no Google Maps
+              </a>
+            </div>
+            <div style="border-top:1px solid rgba(252,251,248,0.12); padding-top:1rem;">
+              <div class="loc-row-label">WhatsApp</div>
+              <div class="loc-row-val">(91) 98178-5467</div>
+            </div>
+            <div style="border-top:1px solid rgba(252,251,248,0.12); padding-top:1rem;">
+              <div class="loc-row-label">Instagram</div>
+              <div class="loc-row-val">
+                <a href="https://www.instagram.com/muriloalves_fisioterapeuta/" target="_blank" rel="noopener" class="loc-link" style="margin-top:0;">@muriloalves_fisioterapeuta</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <img src="assets/logo.webp" alt="Dr. Murilo Alves Fisioterapia Especializada" class="brand-logo" style="height:36px;">
+        <div class="footer-note">Dr. Murilo Alves · Fisioterapia Especializada em Dor · Belém, PA</div>
+      </div>
+      <div class="footer-preview-tag">
+        <span>Prévia não oficial produzida a partir das informações públicas do consultório.</span>
+        <span>Atendimento particular · Marco, Belém/PA</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tracking script (skips ?c=teste) -->
+  <script src="rastreio.js" defer></script>
+
+  <!-- Lenis + GSAP ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", function () {
+      var prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      /* Calm parasympathetic breathing contour canvas in hero */
+      var canvas = document.getElementById("breath-canvas");
+      if (canvas && !prefersReduced) {
+        var ctx = canvas.getContext("2d");
+        var w = 0, h = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+        function resize() {
+          w = canvas.clientWidth; h = canvas.clientHeight;
+          canvas.width = w * dpr; canvas.height = h * dpr;
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+        resize();
+        window.addEventListener("resize", resize);
+        var t = 0;
+        function drawWaves() {
+          ctx.clearRect(0, 0, w, h);
+          t += 0.008;
+          for (var layer = 0; layer < 4; layer++) {
+            ctx.beginPath();
+            var baseY = h * (0.28 + layer * 0.16);
+            var amp = 18 + layer * 7;
+            ctx.moveTo(0, baseY);
+            for (var x = 0; x <= w; x += 28) {
+              var y = baseY + Math.sin(x * 0.0028 + t + layer * 1.1) * amp + Math.cos(x * 0.0014 - t * 0.6) * 10;
+              ctx.lineTo(x, y);
+            }
+            ctx.strokeStyle = layer % 2 === 0 ? "rgba(15, 138, 147, 0.12)" : "rgba(184, 145, 70, 0.11)";
+            ctx.lineWidth = 1.25;
+            ctx.stroke();
+          }
+          requestAnimationFrame(drawWaves);
+        }
+        requestAnimationFrame(drawWaves);
+      }
+
+      /* FAQ Accordion */
+      document.querySelectorAll(".faq-trigger").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var item = btn.closest(".faq-item");
+          var panel = item.querySelector(".faq-panel");
+          var isOpen = item.classList.contains("open");
+          document.querySelectorAll(".faq-item.open").forEach(function (other) {
+            other.classList.remove("open");
+            other.querySelector(".faq-trigger").setAttribute("aria-expanded", "false");
+            other.querySelector(".faq-panel").style.maxHeight = "0px";
+          });
+          if (!isOpen) {
+            item.classList.add("open");
+            btn.setAttribute("aria-expanded", "true");
+            panel.style.maxHeight = panel.scrollHeight + "px";
+          }
+        });
+      });
+
+      /* Vertebral scroll axis */
+      var vertebrae = document.querySelectorAll(".vertebra");
+      function syncSpine() {
+        var doc = document.documentElement;
+        var ratio = window.scrollY / Math.max(1, doc.scrollHeight - window.innerHeight);
+        var activeIdx = Math.min(vertebrae.length - 1, Math.floor(ratio * vertebrae.length));
+        vertebrae.forEach(function (v, idx) {
+          v.classList.toggle("active", idx <= activeIdx);
+        });
+      }
+      window.addEventListener("scroll", syncSpine, { passive: true });
+      syncSpine();
+
+      /* Lenis + GSAP */
+      function initMotion() {
+        if (prefersReduced || typeof gsap === "undefined" || typeof ScrollTrigger === "undefined") return;
+        gsap.registerPlugin(ScrollTrigger);
+
+        if (typeof Lenis !== "undefined") {
+          var lenis = new Lenis({ duration: 1.05, smoothWheel: true });
+          lenis.on("scroll", ScrollTrigger.update);
+          gsap.ticker.add(function (time) { lenis.raf(time * 1000); });
+          gsap.ticker.lagSmoothing(0);
+        }
+
+        gsap.from(".hero-stagger", {
+          y: 26, opacity: 0, duration: 0.85, stagger: 0.1, ease: "power3.out", clearProps: "transform"
+        });
+
+        /* Scroll-expanding clinical portrait showcase on desktop */
+        if (window.innerWidth > 980) {
+          var frame = document.getElementById("expand-frame");
+          var img = document.getElementById("expand-img");
+          if (frame && img) {
+            gsap.to(frame, {
+              width: "100%", borderRadius: "12px", ease: "none",
+              scrollTrigger: { trigger: ".showcase-section", start: "top 82%", end: "center 45%", scrub: 0.8 }
+            });
+            gsap.to(img, {
+              scale: 1, ease: "none",
+              scrollTrigger: { trigger: ".showcase-section", start: "top bottom", end: "bottom top", scrub: 0.8 }
+            });
+          }
+        }
+
+        gsap.utils.toArray(".reveal").forEach(function (el) {
+          gsap.from(el, {
+            y: 24, opacity: 0, duration: 0.75, ease: "power2.out", clearProps: "transform",
+            scrollTrigger: { trigger: el, start: "top 86%", once: true }
+          });
+        });
+      }
+
+      if (document.readyState === "complete") {
+        initMotion();
+      } else {
+        window.addEventListener("load", initMotion);
+      }
+    });
+  </script>
+</body>
+</html>
