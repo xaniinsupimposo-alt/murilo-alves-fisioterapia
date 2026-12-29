@@ -28,9 +28,8 @@
   try {
     fetch(endpoint, {
       method: "POST",
-      mode: "cors",
+      mode: "no-cors",
       keepalive: true,
-      headers: { "Content-Type": "text/plain; charset=utf-8" },
       body: "ABRIU " + slug + " c=" + code + " | " + device + " | " + ref
     }).catch(function () {});
   } catch (e) {}
@@ -43,9 +42,9 @@
     var msg = "SAIU " + slug + " c=" + code + " | " + secs + "s | scroll " + maxScroll + "%";
     try {
       if (navigator.sendBeacon) {
-        navigator.sendBeacon(endpoint, new Blob([msg], { type: "text/plain; charset=utf-8" }));
+        navigator.sendBeacon(endpoint, msg);
       } else {
-        fetch(endpoint, { method: "POST", keepalive: true, body: msg }).catch(function () {});
+        fetch(endpoint, { method: "POST", mode: "no-cors", keepalive: true, body: msg }).catch(function () {});
       }
     } catch (e) {}
   }
